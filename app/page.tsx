@@ -96,7 +96,7 @@ export default function Home() {
               </div>
               <div className="op__photo">
                 {site.hero.photo.src ? (
-                  <PhotoSlot photo={site.hero.photo} sizes="100vw" priority />
+                  <PhotoSlot photo={site.hero.photo} sizes="100vw" priority className="!absolute inset-0" />
                 ) : (
                   <ArtPanel photo={site.hero.photo} label="Hero" priority />
                 )}

@@ -2,6 +2,10 @@
 
 Wild Hearts Home Bakery. A home baker in Worcester, Massachusetts. Weekend drops, front yard pickup, orders through Hotplate.
 
+## Imagery (December 1, 2026)
+
+At the owner's request the empty photo slots now hold AI-generated illustrations (Higgsfield, GPT Image 2.6, high quality), art directed as pastel, soft window light, editorial and realistic, matched to her menu descriptions. This reverses the original "no AI food images" rule, so two safeguards apply: every such image carries `illustration: true`, which prints an "Illustration" tag on it and a disclosure line in the footer; and no image depicts Lauren or any identifiable person (the portrait slot shows hands only). Real photos replace them file by file (see `SHOT_LIST.md`).
+
 ## Current system: 8B florist template, in her brand (November 18, 2026)
 
 Supersedes the layout notes below. Her colors and fonts (next section) still apply.

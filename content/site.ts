@@ -34,10 +34,12 @@ export const site = {
     tagline: "Organic sourdough, cookies & cinnamon rolls",
     // From the live site, lightly edited: em dash removed.
     lede: "Organic sourdough, fresh-baked cookies, and gooey buttercream cinnamon rolls from my home kitchen.",
+    // TODO(content): AI illustration until shot 01 is taken. See SHOT_LIST.md.
     photo: {
-      src: null,
-      alt: "A Classic Sourdough Loaf cut open to show its airy crumb.",
+      src: "/photos/01-hero.webp",
+      alt: "Illustration: a sourdough loaf cut open to show its airy crumb, with slices and butter on pastel linen.",
       shot: 1,
+      illustration: true,
     },
   },
 
@@ -58,17 +60,21 @@ export const site = {
     ],
     signatureLine: "If I wouldn't feed it to my family, I won't feed it to yours.",
     signedAs: "Lauren",
+    // TODO(content): AI illustration of hands only, never of Lauren. Replace with her real portrait (shot 14).
     photo: {
-      src: null,
-      alt: "Lauren in her kitchen with a tray of cinnamon rolls.",
+      src: "/photos/14-shaping-dough.webp",
+      alt: "Illustration: a baker's floured hands shaping a round of sourdough dough on a wooden counter.",
       shot: 14,
+      illustration: true,
     },
   },
 
+  // TODO(content): AI illustration until shot 13 is taken.
   stallPhoto: {
-    src: null,
-    alt: "The Wild Hearts pickup table set out on a Saturday morning.",
+    src: "/photos/13-pickup-table.webp",
+    alt: "Illustration: a garden bake stall table with sourdough loaves in paper bags, cookies under a glass dome and frosted cinnamon rolls.",
     shot: 13,
+    illustration: true,
   },
 
   /** Shown in the holiday section whenever no holiday menu is live. Her words, em dash removed. */
@@ -85,6 +91,13 @@ export const site = {
     howIntro: "Three plain steps, from Hotplate to your table.",
     closingNote: "Every drop is ordered and paid for on Hotplate.",
   },
+
+  /**
+   * Shown in the footer while any photo is marked illustration: true. Delete the text (set to null)
+   * once every illustration has been replaced by a real photo of her bakes.
+   */
+  illustrationNote:
+    "Images marked Illustration are AI-generated stand-ins until real photos of my bakes are ready." as string | null,
 
   /** Footer line, from the live site. */
   footerLine: "Organic sourdough · Cookies · Cinnamon rolls",

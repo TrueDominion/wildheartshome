@@ -43,6 +43,7 @@ export function Footer() {
         </div>
       </div>
       {site.complianceStatement && <p className="t-small pb-6 text-soft">{site.complianceStatement}</p>}
+      {site.illustrationNote && <p className="t-small pb-6 text-soft">{site.illustrationNote}</p>}
       <div className="ft__base t-small">
         <p>
           © {new Date().getFullYear()} {site.name}, {site.location.city} · Design adapted from{" "}

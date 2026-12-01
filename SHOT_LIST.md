@@ -38,6 +38,10 @@ The number appears on the site's placeholder, so you can see where each one goes
 - No house number, street sign, license plate or recognizable house front.
 - Turn off location tagging on the phone, or strip location data when exporting.
 
+## Replacing the current illustrations
+
+The site launched with AI-generated stand-ins for shots 01 to 08, 13 and 14, stored in `public/photos/` under the same file names a real photo should use. To swap one: export the real photo per the rules below, upload it with the same name (overwriting the stand-in), then in the content file remove `illustration: true` from that photo and drop "Illustration:" from its alt text.
+
 ## File rules
 
 1. **Export as WebP or JPG**, color profile sRGB.

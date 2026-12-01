@@ -15,7 +15,7 @@ export const menu: MenuCategory[] = [
         variants: [{ label: "", size: null, price: null }],
         allergens: null,
         status: "available",
-        photo: { src: null, alt: "Classic Sourdough Loaf with a deep golden crust.", shot: 2 },
+        photo: { src: "/photos/02-classic-loaf.webp", alt: "Illustration: a classic sourdough loaf with a deep golden, scored crust.", shot: 2, illustration: true },
       },
       {
         id: "garlic-rosemary-loaf",
@@ -25,7 +25,7 @@ export const menu: MenuCategory[] = [
         variants: [{ label: "", size: null, price: null }],
         allergens: null,
         status: "available",
-        photo: { src: null, alt: "Garlic and Rosemary Loaf, sliced, with rosemary flecks in the crumb.", shot: 3 },
+        photo: { src: "/photos/03-garlic-rosemary-loaf.webp", alt: "Illustration: a garlic and rosemary sourdough, sliced to show rosemary and garlic in the crumb.", shot: 3, illustration: true },
       },
       {
         id: "everything-loaf",
@@ -36,7 +36,7 @@ export const menu: MenuCategory[] = [
         // TODO(content): her description lists sesame. Confirm the full allergen list.
         allergens: null,
         status: "available",
-        photo: { src: null, alt: "Everything Seasoned Loaf with a seeded crust.", shot: 4 },
+        photo: { src: "/photos/04-everything-loaf.webp", alt: "Illustration: a sourdough loaf with a crust of sesame, poppy seed, garlic and onion.", shot: 4, illustration: true },
       },
     ],
   },
@@ -51,7 +51,7 @@ export const menu: MenuCategory[] = [
         variants: [{ label: "", size: null, price: null }],
         allergens: null,
         status: "available",
-        photo: { src: null, alt: "A stack of chocolate chip cookies, one broken open.", shot: 5 },
+        photo: { src: "/photos/05-chocolate-chip-cookies.webp", alt: "Illustration: a stack of chocolate chip cookies, one broken open.", shot: 5, illustration: true },
       },
       {
         id: "snickerdoodles",
@@ -60,7 +60,7 @@ export const menu: MenuCategory[] = [
         variants: [{ label: "", size: null, price: null }],
         allergens: null,
         status: "available",
-        photo: { src: null, alt: "Snickerdoodles dusted in cinnamon sugar.", shot: 6 },
+        photo: { src: "/photos/06-snickerdoodles.webp", alt: "Illustration: snickerdoodles dusted in cinnamon sugar.", shot: 6, illustration: true },
       },
       {
         id: "ginger-molasses",
@@ -69,7 +69,7 @@ export const menu: MenuCategory[] = [
         variants: [{ label: "", size: null, price: null }],
         allergens: null,
         status: "available",
-        photo: { src: null, alt: "Dark ginger molasses cookies with crackled tops.", shot: 7 },
+        photo: { src: "/photos/07-ginger-molasses-cookies.webp", alt: "Illustration: dark ginger molasses cookies with crackled tops.", shot: 7, illustration: true },
       },
     ],
   },
@@ -88,7 +88,7 @@ export const menu: MenuCategory[] = [
         ],
         allergens: null,
         status: "available",
-        photo: { src: null, alt: "Four frosted cinnamon rolls in a pan.", shot: 8 },
+        photo: { src: "/photos/08-cinnamon-rolls.webp", alt: "Illustration: four frosted cinnamon rolls in a pan.", shot: 8, illustration: true },
       },
     ],
   },

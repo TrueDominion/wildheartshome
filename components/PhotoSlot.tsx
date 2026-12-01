@@ -48,6 +48,11 @@ export function PhotoSlot({ photo, ratio, sizes, priority = false, className = "
         blurDataURL={BLUR}
         className="object-cover"
       />
+      {photo.illustration && (
+        <span className="t-label absolute bottom-3 left-3 bg-paper/90 px-2 py-1 text-[11px] text-dark">
+          Illustration
+        </span>
+      )}
     </div>
   );
 }

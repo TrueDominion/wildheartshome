@@ -11,6 +11,11 @@ export type Photo = {
   alt: string;
   /** Shot number from SHOT_LIST.md, printed on the placeholder so you know which photo goes where. */
   shot: number;
+  /**
+   * true for a stand-in image that is not a photo of her actual bakes (AI generated).
+   * The site labels it "Illustration" so customers are not misled. Remove once a real photo replaces it.
+   */
+  illustration?: boolean;
 };
 
 export type Variant = {
