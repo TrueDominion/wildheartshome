@@ -2,9 +2,11 @@
 
 Wild Hearts Home Bakery. A home baker in Worcester, Massachusetts. Weekend drops, front yard pickup, orders through Hotplate.
 
-## Imagery (December 1, 2026)
+## Imagery (December 4, 2026)
 
-At the owner's request the empty photo slots now hold AI-generated illustrations (Higgsfield, GPT Image 2.6, high quality), art directed as pastel, soft window light, editorial and realistic, matched to her menu descriptions. This reverses the original "no AI food images" rule, so two safeguards apply: every such image carries `illustration: true`, which prints an "Illustration" tag on it and a disclosure line in the footer; and no image depicts Lauren or any identifiable person (the portrait slot shows hands only). Real photos replace them file by file (see `SHOT_LIST.md`).
+Every image is now a real photo from her December 2026 product shoot (Nikon D750, `DTC_` files): 20 photos in all. The AI illustrations of December 1 are gone, so the "Illustration" tag and footer disclosure no longer show (the `illustration` flag still works if a stand-in is ever needed again). The four ChatGPT-made PNGs from the shoot folder were not used. Children appear only as hands and sweaters, never faces. The About me slot holds a kitchen table photo until there is a portrait of Lauren.
+
+With real photos in hand, three template ideas that were left out for lack of pictures are now in: the portfolio grid whose columns settle into line ("work", here a six photo gallery after the menu), a photo on each sideways How it works panel ("dusk"), and the window-opening photo in the holiday band ("night school").
 
 ## Current system: 8B florist template, in her brand (November 18, 2026)
 
@@ -29,7 +31,7 @@ Supersedes the layout notes below. Her colors and fonts (next section) still app
 
 **Not adopted, and why**
 - The 27 Unsplash photos: the brief rules out stock photography. Empty photo slots show her flower on a peach panel with the shot number.
-- Events, growers, portfolio and order form sections: no real content for them, and Hotplate is the checkout.
+- Events, growers and order form sections: no real content for them, and Hotplate is the checkout. (The portfolio grid was added on December 4, 2026 as the gallery.)
 - The smooth wheel script: it takes over scrolling, which the brief bans.
 - TikTok Sans and Brygada 1918: her guide specifies Beth Ellen and Lora.
 

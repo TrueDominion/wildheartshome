@@ -26,12 +26,14 @@ The number appears on the site's placeholder, so you can see where each one goes
 | 06 | Menu | Snickerdoodles | Vertical 4:5, overhead on parchment, sugar visible |
 | 07 | Menu | Ginger Molasses Cookies | Vertical 4:5, close on the crackled tops |
 | 08 | Menu | Cinnamon rolls, 4-pack | Vertical 4:5, overhead in the pan or box, frosting detail |
-| 09 | Spare | One cinnamon roll pulled apart | Close, for Instagram or a future single roll photo |
-| 10 | Spare | Holiday bake (when she has one) | Vertical and horizontal |
-| 11 | Spare | Hands shaping dough or scoring a loaf | Horizontal, process shot |
-| 12 | Spare | A bagged order ready for pickup | Vertical, shows the real packaging |
+| 09 | Gallery | One cinnamon roll, held or pulled apart | Vertical 4:5 |
+| 10 | Holiday band | Holiday bake | Vertical 4:5 |
+| 11 | How it works, step 3 | Hands with a loaf, shaping dough or scoring | Vertical 4:5 |
+| 12 | How it works, step 2 | A bagged order ready for pickup | Vertical 4:5, shows the real packaging |
 | 13 | Wide band between Menu and Holiday | The pickup table set out on a Saturday morning | Horizontal, very wide (21:9 crop), table and bakes, no house numbers or street signs |
-| 14 | About me | Lauren in her kitchen | Vertical 3:4, natural light, holding a tray or a loaf |
+| 14 | About me | Lauren in her kitchen | Vertical 3:4, natural light, holding a tray or a loaf (a kitchen table photo stands in) |
+| 15 | How it works, step 1 | A labeled bag of cookies | Vertical 4:5 |
+| 16 to 20 | Gallery (with 09) | Bagels, cinnamon raisin loaf, jam hearts, toffee cookies, classic loaf with butter | Vertical 4:5 |
 
 ## Privacy checks before using any photo
 

@@ -1,4 +1,5 @@
 // Site wide settings and words. Edit the text between the quotes.
+import type { Photo } from "./types";
 
 export const site = {
   name: "Wild Hearts Home Bakery",
@@ -58,13 +59,12 @@ export const site = {
     ],
     signatureLine: "If I wouldn't feed it to my family, I won't feed it to yours.",
     signedAs: "Lauren",
-    // TODO(content): AI illustration of hands only, never of Lauren. Replace with her real portrait (shot 14).
+    // TODO(content): a real photo of her kitchen table. Swap in a portrait of Lauren when she has one (shot 14).
     photo: {
-      src: "/photos/14-shaping-dough.webp",
-      alt: "Illustration: a baker's floured hands shaping a round of sourdough dough on a wooden counter.",
+      src: "/photos/14-kitchen-table.webp",
+      alt: "A sliced seeded sourdough on a wooden board by a window, a buttered slice on a white plate and a lit candle.",
       shot: 14,
-      illustration: true,
-    },
+    } as Photo,
   },
 
   stallPhoto: {
@@ -78,6 +78,54 @@ export const site = {
     heading: "Holiday specials",
     body: "During the holidays, I put together special seasonal menus. Think festive flavors, gift-worthy treats, and limited-time bakes you won't find the rest of the year.",
     follow: "Follow along on Hotplate so you don't miss the next holiday drop.",
+    photo: {
+      src: "/photos/10-holiday-cookies.webp",
+      alt: "A platter of cookies with jam-filled hearts, ginger molasses and chocolate chip cookies, on a sage linen with a gold ribbon.",
+      shot: 10,
+    } as Photo,
+  },
+
+  /**
+   * Photo grid after the menu. Six photos read best (three columns on computers, two on phones).
+   * Each has a short title and caption. Keep captions to what is in the photo.
+   */
+  gallery: {
+    label: "Recent bakes",
+    heading: "From my kitchen",
+    ribbon: "small batches",
+    intro: "What's on each drop changes week to week. Hotplate always has the current menu.",
+    items: [
+      {
+        title: "Sourdough bagels",
+        caption: "Plain, everything and cheddar",
+        photo: { src: "/photos/16-bagels.webp", alt: "Three sourdough bagels stacked: plain on top, everything in the middle, cheddar at the bottom.", shot: 16 },
+      },
+      {
+        title: "Classic cinnamon roll",
+        caption: "Topped with buttercream frosting",
+        photo: { src: "/photos/09-cinnamon-roll.webp", alt: "Hands holding a frosted cinnamon roll over a floral plate.", shot: 9 },
+      },
+      {
+        title: "Jam-filled hearts",
+        caption: "Dusted with powdered sugar",
+        photo: { src: "/photos/18-jam-hearts.webp", alt: "A sandwich cookie with a heart cut out showing red jam, dusted with powdered sugar, on marble.", shot: 18 },
+      },
+      {
+        title: "Cinnamon raisin sourdough",
+        caption: "With organic raisins and cinnamon",
+        photo: { src: "/photos/17-cinnamon-raisin-loaf.webp", alt: "A cut cinnamon raisin sourdough in a mustard linen beside a candle, a slice on a floral plate.", shot: 17 },
+      },
+      {
+        title: "Chocolate chip toffee cookies",
+        caption: "Chocolate chips and toffee pieces",
+        photo: { src: "/photos/19-chocolate-chip-toffee.webp", alt: "A chocolate chip cookie with a melted toffee piece on top, on marble.", shot: 19 },
+      },
+      {
+        title: "Classic sourdough",
+        caption: "Just warm with butter",
+        photo: { src: "/photos/20-classic-with-butter.webp", alt: "A cut sourdough loaf on a board by a window, with a buttered slice on a glass plate and a candle.", shot: 20 },
+      },
+    ] as { title: string; caption: string; photo: Photo }[],
   },
 
   /** Short lines that introduce sections. Written for the site; edit freely in her voice. */
@@ -85,6 +133,12 @@ export const site = {
     menuIntro:
       "What I bake, with sizes, prices and allergens. Each week's drop on Hotplate is chosen from this list.",
     howIntro: "Three plain steps, from Hotplate to your table.",
+    /** One photo per How it works step, in order. */
+    howPhotos: [
+      { src: "/photos/15-bagged-cookies.webp", alt: "A labeled bag of classic chocolate chip cookies on a table by a sunny window.", shot: 15 },
+      { src: "/photos/12-bagged-loaf.webp", alt: "A classic sourdough loaf in a clear bag tied with a red ribbon, labeled with its ingredients.", shot: 12 },
+      { src: "/photos/11-hands-loaf.webp", alt: "Hands setting a cinnamon raisin sourdough loaf on a wooden board.", shot: 11 },
+    ] as Photo[],
     closingNote: "Every drop is ordered and paid for on Hotplate.",
   },
 
@@ -93,7 +147,7 @@ export const site = {
    * once every illustration has been replaced by a real photo of her bakes.
    */
   illustrationNote:
-    "Images marked Illustration are AI-generated stand-ins until real photos of my bakes are ready." as string | null,
+    null as string | null,
 
   /** Footer line, from the live site. */
   footerLine: "Organic sourdough · Cookies · Cinnamon rolls",

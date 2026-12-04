@@ -10,6 +10,7 @@ import { money } from "@/lib/order";
 import { clock, closesPhrase, dayDate, timeWindow, weekday } from "@/lib/time";
 import { Flower } from "./Flower";
 import { OrderButton } from "./OrderButton";
+import { PhotoSlot } from "./PhotoSlot";
 import { useNow } from "./Now";
 import { Status } from "./Status";
 
@@ -199,6 +200,11 @@ export function Steps({ drops }: { drops: ResolvedDrop[] }) {
                 </h3>
                 <p>{s.body}</p>
               </div>
+              {site.sections.howPhotos[i] && (
+                <div className="how__ph">
+                  <PhotoSlot photo={site.sections.howPhotos[i]} sizes="(min-width: 768px) 38vw, 100vw" />
+                </div>
+              )}
             </li>
           ))}
         </ol>
@@ -208,6 +214,17 @@ export function Steps({ drops }: { drops: ResolvedDrop[] }) {
 }
 
 /* ---------- Holiday band ---------- */
+
+/** The holiday photo opens like a window as it scrolls in. Falls back to her flower with no photo. */
+function HolidayPhoto() {
+  const photo = site.holidayStanding.photo;
+  if (!photo.src) return <Flower className="hol__flower" />;
+  return (
+    <div className="hol__ph" data-motion="window">
+      <PhotoSlot photo={photo} sizes="(min-width: 761px) 40vw, 100vw" />
+    </div>
+  );
+}
 
 export function Holiday({ holiday }: { holiday: ResolvedHoliday | null }) {
   const now = useNow();
@@ -225,7 +242,7 @@ export function Holiday({ holiday }: { holiday: ResolvedHoliday | null }) {
           <p className="hol__lead">{site.holidayStanding.follow}</p>
           <OrderButton position="holiday" label="Follow on Hotplate" tone="light" />
         </div>
-        <Flower className="hol__flower" />
+        <HolidayPhoto />
       </>
     );
   }
@@ -260,6 +277,7 @@ export function Holiday({ holiday }: { holiday: ResolvedHoliday | null }) {
         {open && <OrderButton position="holiday" tone="light" />}
       </div>
       <div className="hol__dates">
+        <HolidayPhoto />
         <div>
           <span className="rule" aria-hidden="true" data-motion="rule" />
           <p className="t-label">Order by</p>
@@ -272,7 +290,6 @@ export function Holiday({ holiday }: { holiday: ResolvedHoliday | null }) {
           <p className="t-h4 mt-2">{dayDate(live.pickupStart)}</p>
           <p className="t-small">{timeWindow(live.pickupStart, live.pickupEnd)}</p>
         </div>
-        <Flower className="hol__flower" />
       </div>
     </>
   );

@@ -13,7 +13,7 @@ In priority order. Each item names the file it goes in. Nothing on the site was 
 ## Soon after launch
 
 6. **Prices and sizes.** Per item and per variant (Single, 4-pack). Goes in `content/menu.ts`. Until set, the site says "Price on Hotplate".
-7. **Real photos.** Shots 01 to 08 and 13 are now real photos from her December 2026 product shoot (Nikon, `DTC_` files). One AI illustration is left: shot 14, the About me photo (it shows hands only, never her). Replace it with a real portrait of Lauren in her kitchen, see `SHOT_LIST.md`, then remove `illustration: true` from `story.photo` and set `illustrationNote` in `content/site.ts` to `null`.
+7. **A portrait of Lauren.** Every image is now a real photo from her December 2026 shoot. The About me slot shows her kitchen table (shot 14) until there is a photo of her in her kitchen; drop it in as `public/photos/14-...` and point `story.photo` in `content/site.ts` at it. Also check the gallery captions in `content/site.ts` (`gallery`): they name the bagels, cinnamon raisin loaf, jam hearts and toffee cookies from the bag labels, and she may call them something else.
 8. **FAQ answers she has not written yet.** In `content/faq.ts`, these are hidden until answered:
    - Can I cancel or change my order?
    - Do you take custom orders?

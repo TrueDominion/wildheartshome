@@ -136,6 +136,51 @@ export default function Home() {
           <MenuBench rows={rows} />
         </section>
 
+        {/* Gallery: six photos in columns that settle into line (template "work") */}
+        <section id="gallery" className="sec gal" aria-labelledby="gallery-title">
+          <header className="gal__head">
+            <p className="t-label">{site.gallery.label}</p>
+            <h2 id="gallery-title" className="t-h2" data-motion="lift">
+              {site.gallery.heading}
+            </h2>
+            <p className="head__intro">{site.gallery.intro}</p>
+          </header>
+          <p
+            className="gal__ribbon t-script ribbon-move"
+            aria-hidden="true"
+            style={{ ["--len" as string]: site.gallery.ribbon.length }}
+          >
+            {site.gallery.ribbon}
+          </p>
+          <ul className="gal__grid">
+            {site.gallery.items.map((g) => (
+              <li key={g.photo.src} className="gal__item">
+                <figure>
+                  <PhotoSlot
+                    photo={g.photo}
+                    ratio="4 / 5"
+                    sizes="(min-width: 761px) 33vw, 50vw"
+                    className="gal__ph"
+                  />
+                  <figcaption>
+                    <span className="t-h4">{g.title}</span>
+                    <span className="t-small">{g.caption}</span>
+                  </figcaption>
+                </figure>
+              </li>
+            ))}
+          </ul>
+          <a className="gal__more rowlink" href="#this-week">
+            <span className="rule" aria-hidden="true" />
+            <span className="rowlink__label">See this week&apos;s drop</span>
+            <span className="icon" aria-hidden="true">
+              <svg viewBox="0 0 16 16" width="14" height="14">
+                <path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.6" />
+              </svg>
+            </span>
+          </a>
+        </section>
+
         {/* Holiday band */}
         <section id="holiday" className="sec" aria-labelledby="holiday-title">
           <Holiday holiday={resolvedHoliday} />

@@ -719,6 +719,44 @@ a {
   text-align: center;
 }
 
+/* ---------- Gallery: photo grid (template "work") ---------- */
+.gal__head {
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+  text-align: center;
+}
+.gal__head .head__intro {
+  max-width: 52ch;
+}
+.gal__ribbon {
+  text-align: center;
+  margin: clamp(0px, 1vw, 12px) 0 clamp(18px, 3vw, 40px);
+  white-space: nowrap;
+}
+.gal__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(30px, 4vw, 56px) 8px;
+}
+.gal__item figcaption {
+  display: grid;
+  gap: 4px;
+  padding-top: 12px;
+}
+.gal__more {
+  margin-top: clamp(44px, 6vw, 84px);
+}
+@media (max-width: 760px) {
+  .gal__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 8px;
+  }
+  .gal__item .t-h4 {
+    font-size: 18px;
+  }
+}
+
 /* ---------- Holiday (template "night school" band) ---------- */
 #holiday {
   display: grid;
@@ -754,7 +792,7 @@ a {
   align-content: start;
   padding-top: 8px;
 }
-.hol__dates div {
+.hol__dates > div:not(.hol__ph) {
   position: relative;
   padding-top: 16px;
 }
@@ -764,9 +802,28 @@ a {
   height: auto;
   margin-top: 12px;
 }
+.hol__ph {
+  position: sticky;
+  top: calc(var(--nav-h, 60px) + 4vh);
+  aspect-ratio: 4 / 5;
+  overflow: clip;
+}
+.hol__ph > * {
+  height: 100%;
+}
+.hol__dates .hol__ph {
+  position: relative;
+  top: auto;
+  margin-bottom: 8px;
+}
 @media (max-width: 760px) {
   #holiday {
     grid-template-columns: minmax(0, 1fr);
+  }
+  .hol__ph {
+    position: relative;
+    top: auto;
+    aspect-ratio: 4 / 3;
   }
 }
 
@@ -786,7 +843,13 @@ a {
   font-size: clamp(110px, 18vw, 260px);
   line-height: 1;
 }
+.how__num {
+  grid-column: 1;
+  grid-row: 1;
+}
 .how__copy {
+  grid-column: 1;
+  grid-row: 2;
   align-self: end;
   display: grid;
   gap: 14px;
@@ -794,6 +857,17 @@ a {
 }
 .how__copy .t-h4 {
   font-size: clamp(26px, 3vw, 42px);
+}
+.how__ph {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: center;
+  aspect-ratio: 4 / 5;
+  max-height: 72svh;
+  overflow: clip;
+}
+.how__ph > * {
+  height: 100%;
 }
 .how__panel:nth-child(1) {
   background: var(--color-peach);
@@ -816,6 +890,16 @@ a {
   }
   .how__num {
     font-size: clamp(96px, 30vw, 140px);
+  }
+  .how__ph {
+    grid-column: 1;
+    grid-row: 2;
+    aspect-ratio: 4 / 3;
+    max-height: 34svh;
+    width: 100%;
+  }
+  .how__copy {
+    grid-row: 3;
   }
 }
 
@@ -1166,6 +1250,51 @@ details[open] .fq__sign::after {
 @keyframes how-x {
   from { translate: 0 0; }
   to { translate: calc(100cqw - 100%) 0; }
+}
+
+/* Gallery: the three columns start at different heights and settle into line. */
+[data-live] .gal__grid {
+  view-timeline: --gal block;
+}
+[data-live] .gal__item {
+  animation-timeline: --gal;
+  animation-range: cover 0% cover calc(50% - 5vh);
+  animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1);
+  animation-fill-mode: both;
+}
+@media (min-width: 761px) {
+  [data-live] .gal__item:nth-child(3n + 1) { animation-name: gal-a; }
+  [data-live] .gal__item:nth-child(3n + 2) { animation-name: gal-b; }
+  [data-live] .gal__item:nth-child(3n + 3) { animation-name: gal-c; }
+}
+@media (max-width: 760px) {
+  [data-live] .gal__item:nth-child(2n + 1) { animation-name: gal-a-m; }
+  [data-live] .gal__item:nth-child(2n + 2) { animation-name: gal-b-m; }
+}
+@keyframes gal-a { from { translate: 0 18vh; } to { translate: 0 0; } }
+@keyframes gal-b { from { translate: 0 -12vh; } to { translate: 0 0; } }
+@keyframes gal-c { from { translate: 0 30vh; } to { translate: 0 0; } }
+@keyframes gal-a-m { from { translate: 0 16vh; } to { translate: 0 0; } }
+@keyframes gal-b-m { from { translate: 0 -10vh; } to { translate: 0 0; } }
+
+/* Holiday photo: opens like a window from a narrow centre strip. */
+[data-live] [data-motion~="window"] {
+  animation: motion-window 1.25s cubic-bezier(0.76, 0, 0.24, 1) both paused;
+}
+[data-live] [data-motion~="window"] img {
+  animation: motion-window-img 1.7s cubic-bezier(0.33, 1, 0.67, 1) both paused;
+}
+[data-live] [data-motion~="window"].is-in img {
+  animation-play-state: running;
+}
+@keyframes motion-window {
+  0% { clip-path: inset(0% 42%); }
+  99.99% { clip-path: inset(0%); }
+  100% { clip-path: none; }
+}
+@keyframes motion-window-img {
+  from { scale: 1.18; }
+  to { scale: 1; }
 }
 
 /* Closing: the card slides in with a slight tilt. */

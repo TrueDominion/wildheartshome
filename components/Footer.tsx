@@ -14,6 +14,7 @@ export function Footer() {
           <p className="t-label">The bakery</p>
           <a className="link-2" href="#this-week">This week</a>
           <a className="link-2" href="#menu">Menu</a>
+          <a className="link-2" href="#gallery">Gallery</a>
           <a className="link-2" href="#holiday">Holiday</a>
           <a className="link-2" href="#how">How it works</a>
         </nav>
