@@ -961,6 +961,8 @@ details[open] .fq__sign::after {
 @media (max-width: 760px) {
   #order {
     display: block;
+    /* Browsers that apply justify-items to block layout would otherwise shrink the photo to zero width. */
+    place-items: normal;
     min-height: 0;
     padding: 0 0 48px;
   }

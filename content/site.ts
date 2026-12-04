@@ -34,12 +34,10 @@ export const site = {
     tagline: "Organic sourdough, cookies & cinnamon rolls",
     // From the live site, lightly edited: em dash removed.
     lede: "Organic sourdough, fresh-baked cookies, and gooey buttercream cinnamon rolls from my home kitchen.",
-    // TODO(content): AI illustration until shot 01 is taken. See SHOT_LIST.md.
     photo: {
       src: "/photos/01-hero.webp",
-      alt: "Illustration: a sourdough loaf cut open to show its airy crumb, with slices and butter on pastel linen.",
+      alt: "A sourdough loaf cut open to show its airy crumb, wrapped in a mustard linen, with slices on a plate and a candle behind.",
       shot: 1,
-      illustration: true,
     },
   },
 
@@ -69,12 +67,10 @@ export const site = {
     },
   },
 
-  // TODO(content): AI illustration until shot 13 is taken.
   stallPhoto: {
     src: "/photos/13-pickup-table.webp",
-    alt: "Illustration: a garden bake stall table with sourdough loaves in paper bags, cookies under a glass dome and frosted cinnamon rolls.",
+    alt: "Four sourdough loaves in clear bags tied with red ribbons and labeled, lined up on a wooden table by a sunny window.",
     shot: 13,
-    illustration: true,
   },
 
   /** Shown in the holiday section whenever no holiday menu is live. Her words, em dash removed. */

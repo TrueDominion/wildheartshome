@@ -15,7 +15,7 @@ export const menu: MenuCategory[] = [
         variants: [{ label: "", size: null, price: null }],
         allergens: null,
         status: "available",
-        photo: { src: "/photos/02-classic-loaf.webp", alt: "Illustration: a classic sourdough loaf with a deep golden, scored crust.", shot: 2, illustration: true },
+        photo: { src: "/photos/02-classic-loaf.webp", alt: "A classic sourdough loaf cut open to show its airy crumb, wrapped in a mustard linen beside a buttered slice.", shot: 2 },
       },
       {
         id: "garlic-rosemary-loaf",
@@ -25,7 +25,7 @@ export const menu: MenuCategory[] = [
         variants: [{ label: "", size: null, price: null }],
         allergens: null,
         status: "available",
-        photo: { src: "/photos/03-garlic-rosemary-loaf.webp", alt: "Illustration: a garlic and rosemary sourdough, sliced to show rosemary and garlic in the crumb.", shot: 3, illustration: true },
+        photo: { src: "/photos/03-garlic-rosemary-loaf.webp", alt: "A garlic and rosemary sourdough on a wooden board, three slices cut to show roasted garlic in the crumb.", shot: 3 },
       },
       {
         id: "everything-loaf",
@@ -36,7 +36,7 @@ export const menu: MenuCategory[] = [
         // TODO(content): her description lists sesame. Confirm the full allergen list.
         allergens: null,
         status: "available",
-        photo: { src: "/photos/04-everything-loaf.webp", alt: "Illustration: a sourdough loaf with a crust of sesame, poppy seed, garlic and onion.", shot: 4, illustration: true },
+        photo: { src: "/photos/04-everything-loaf.webp", alt: "An everything seasoned sourdough loaf on a wooden board, its crust covered in sesame, poppy seed, garlic and onion.", shot: 4 },
       },
     ],
   },
@@ -51,7 +51,7 @@ export const menu: MenuCategory[] = [
         variants: [{ label: "", size: null, price: null }],
         allergens: null,
         status: "available",
-        photo: { src: "/photos/05-chocolate-chip-cookies.webp", alt: "Illustration: a stack of chocolate chip cookies, one broken open.", shot: 5, illustration: true },
+        photo: { src: "/photos/05-chocolate-chip-cookies.webp", alt: "A stack of chocolate chip cookies with one leaning against it, studded with chocolate chips.", shot: 5 },
       },
       {
         id: "snickerdoodles",
@@ -60,7 +60,7 @@ export const menu: MenuCategory[] = [
         variants: [{ label: "", size: null, price: null }],
         allergens: null,
         status: "available",
-        photo: { src: "/photos/06-snickerdoodles.webp", alt: "Illustration: snickerdoodles dusted in cinnamon sugar.", shot: 6, illustration: true },
+        photo: { src: "/photos/06-snickerdoodles.webp", alt: "A stack of snickerdoodles with one leaning against it, coated in cinnamon sugar.", shot: 6 },
       },
       {
         id: "ginger-molasses",
@@ -69,7 +69,7 @@ export const menu: MenuCategory[] = [
         variants: [{ label: "", size: null, price: null }],
         allergens: null,
         status: "available",
-        photo: { src: "/photos/07-ginger-molasses-cookies.webp", alt: "Illustration: dark ginger molasses cookies with crackled tops.", shot: 7, illustration: true },
+        photo: { src: "/photos/07-ginger-molasses-cookies.webp", alt: "A ginger molasses cookie with a crackled, sugar-sparkled top on white marble.", shot: 7 },
       },
     ],
   },
@@ -88,7 +88,7 @@ export const menu: MenuCategory[] = [
         ],
         allergens: null,
         status: "available",
-        photo: { src: "/photos/08-cinnamon-rolls.webp", alt: "Illustration: four frosted cinnamon rolls in a pan.", shot: 8, illustration: true },
+        photo: { src: "/photos/08-cinnamon-rolls.webp", alt: "Eight frosted cinnamon rolls in a baking dish, seen from above, with two small plates beside it.", shot: 8 },
       },
     ],
   },

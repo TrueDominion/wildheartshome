@@ -13,7 +13,7 @@ In priority order. Each item names the file it goes in. Nothing on the site was 
 ## Soon after launch
 
 6. **Prices and sizes.** Per item and per variant (Single, 4-pack). Goes in `content/menu.ts`. Until set, the site says "Price on Hotplate".
-7. **Real photos.** Every image on the site is currently an AI-generated illustration (made with Higgsfield, December 2026), labeled "Illustration" on the page with a note in the footer. Replace them with real photos of her bakes as soon as possible: customers order from these pictures. See `SHOT_LIST.md`. Priority: shot 01 (hero), shot 14 (her portrait; the current image shows hands only, never her), then shots 02 to 08. When the last one is replaced, set `illustrationNote` in `content/site.ts` to `null`.
+7. **Real photos.** Shots 01 to 08 and 13 are now real photos from her December 2026 product shoot (Nikon, `DTC_` files). One AI illustration is left: shot 14, the About me photo (it shows hands only, never her). Replace it with a real portrait of Lauren in her kitchen, see `SHOT_LIST.md`, then remove `illustration: true` from `story.photo` and set `illustrationNote` in `content/site.ts` to `null`.
 8. **FAQ answers she has not written yet.** In `content/faq.ts`, these are hidden until answered:
    - Can I cancel or change my order?
    - Do you take custom orders?
